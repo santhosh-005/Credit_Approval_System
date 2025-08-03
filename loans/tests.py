@@ -25,6 +25,7 @@ class RegisterAPITest(APITestCase):
     def setUp(self):
         self.url = reverse('register_customer')
         self.data = {
+            'customer_id': 1,
             'first_name': 'John',
             'last_name': 'Doe',
             'age': 30,
